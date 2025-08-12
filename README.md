@@ -30,7 +30,9 @@ Recomendaciones:
 No dudes en mantener el contacto por cualquier duda o sobre como continuar con tu roadmap
 
 Saludos y felicitaciones!
+
 ---
+
 # Project for UTN (Universidad Técnica Nacional)
 
 This was a project made for an intensive course at the UTN.
